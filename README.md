@@ -88,7 +88,7 @@ Reminders appear inside the app at the time you set, with a **Mark done** button
 - **Categories**: add, rename, change the icon, or delete. You choose where the habits move.
 - **Streaks**: allow one missed day in a row, or not.
 - **Reminders**: desktop notifications.
-- Theme (light, dark or match your device), page tips and the welcome guide.
+- Theme (light, dark or match your device), five colour palettes (white, light pink, light purple, light sage and light teal), page tips and the welcome guide.
 - Backup and restore, sample data, and reset.
 
 ---
